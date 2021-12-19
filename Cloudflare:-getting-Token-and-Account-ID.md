@@ -22,3 +22,5 @@ This will replace `<ACCOUNTID>` in `ubios-cert.env`.
 
 1. Exit **My Profile** and navigate to the domain you want to use.
 2. Note your **Account ID** in the right nav.
+
+Instructions for Cloudflare provided by courtesy of @OverengineeredNetwork
