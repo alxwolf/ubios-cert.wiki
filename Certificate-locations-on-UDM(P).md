@@ -17,7 +17,7 @@ Copy the files, then restart
 unifi-os restart
 ````
 
-Status: Firmware 1.8.6 on UDM Pro, tested February 2021
+Status: Firmware 1.11.4 on UDM Pro, tested March 2022
 
 ## Bonus material: Using acme.sh `--deploy-hook ssh`with UDM(P)
 
