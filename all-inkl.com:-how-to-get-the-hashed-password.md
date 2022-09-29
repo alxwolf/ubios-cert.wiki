@@ -1,4 +1,10 @@
-## KAS API authentication
+This page has only historic value, as all-inkl.com has stopped supporting `sha1` hashed passwords. 
+
+As of **December 2022**, all-inkl.com supports only `plain` and session tokens as authentication methods.
+
+So you will have to store your password in plain text. I don't judge.
+
+### KAS API authentication
 
 The KAS server management API requires three items for authentication:
 
@@ -6,7 +12,7 @@ The KAS server management API requires three items for authentication:
 * Login password: your KAS login password, hashed with SHA1
 * Login algorithm: fixed to 'sha1'
 
-## Getting the password hash
+### Getting the password hash
  
 On a Unix / macOS system, you can get the hash for your password `My5up3r5ecre7Password` by running
 
