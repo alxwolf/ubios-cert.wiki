@@ -1,1 +1,1 @@
-[Let's Encrypt certificates by DNS API for Ubiquiti UbiOS](https://github.com/alxwolf/ubios-cert/)
+[Let's Encrypt TLS / SSL certificates by DNS API for UniFi UbiOS](https://github.com/alxwolf/ubios-cert/)
