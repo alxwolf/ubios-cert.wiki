@@ -28,14 +28,14 @@ Copy the files, then restart
 unifi-os restart
 ```
 
+Some more hints on that specific keystore can be found [here](https://github.com/alxwolf/ubios-cert/wiki/Handling-the-Java-Keystore).
+
 ## RADIUS server certificates
 
 ```
 root@udm:~# ls $DATADIR/udapi-config/raddb/certs/
 ca.key           ca.pem           index.txt.attr   server-key.pem   server.pem
 ```
-
-Status: Firmware 1.11.4 on UDM Pro, tested March 2022
 
 ## Bonus: the `Redirector`
 
@@ -50,4 +50,5 @@ drwxr-xr-x    3 root     root        4.0K Jan  1  2000 ..
 drwxr-xr-x    2 root     root        4.0K Jan 15 17:29 .
 ```
 
+Status: Firmware 1.12.37 on UDM Pro, tested January 2023
 
