@@ -37,3 +37,17 @@ ca.key           ca.pem           index.txt.attr   server-key.pem   server.pem
 
 Status: Firmware 1.11.4 on UDM Pro, tested March 2022
 
+## Bonus: the `Redirector`
+
+No idea what this is used for. Will be overwritten / recreated during boot.
+
+```
+~# ls -larth $DATADIR/system/ssl/private/redirector
+total 24K    
+drwxr-xr-x    3 root     root        4.0K Jan  1  2000 ..
+-rw-r--r--    1 root     root        1.8K Jan 15 17:28 server.crt
+-rw-------    1 root     root        1.6K Jan 15 17:29 server.key
+drwxr-xr-x    2 root     root        4.0K Jan 15 17:29 .
+```
+
+
