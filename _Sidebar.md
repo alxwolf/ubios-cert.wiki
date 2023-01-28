@@ -1,0 +1,16 @@
+## UniFi Specialties
+
+* [Certificate Locations on UDM](https://github.com/alxwolf/ubios-cert/wiki/Certificate-locations-on-UDM(P))
+* [$DATADIR: where various versions store their data](https://github.com/alxwolf/ubios-cert/wiki/Certificate-locations-on-UDM(P))
+* [How to display contents fromJava Keystore](https://github.com/alxwolf/ubios-cert/wiki/Handling-the-Java-Keystore)
+
+
+## acme.sh hints
+
+* [How to choose the default CA](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
+* [Deploy hook with `ssh` for UDM](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
+
+## other
+
+* [Provider Cloudflare: Getting Token and Account ID](https://github.com/alxwolf/ubios-cert/wiki/Cloudflare---getting-Token-and-Account-ID)
+* [Provider all-inkl.com: hashed passwords (obsolete)](https://github.com/alxwolf/ubios-cert/wiki/all-inkl.com---how-to-get-the-hashed-password)
