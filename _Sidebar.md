@@ -8,7 +8,7 @@
 ## acme.sh hints
 
 * [How to choose the default CA](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
-* [Deploy hook with `ssh` for UDM](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
+* [Deploy hook with `ssh` for UDM](https://github.com/alxwolf/ubios-cert/wiki/Deploy-with-acme.sh-running-on-remote-machine)
 
 ## other
 
