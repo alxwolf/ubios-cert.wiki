@@ -10,6 +10,8 @@ I move on January 30, 2023 from EA 1.12.37 to EA 1.12.38, then to EA 2.4.27.
 
 :white_check_mark: Running with valid LE certificate. To my surprise, this was not touched during the upgrade.
 
+The installation and renewal process from [ubios-cert](https://github.com/alxwolf/ubios-cert) works well for 2.4.27.
+
 ### SSH access
 
 :grey_exclamation: Host key has changed. Not fatal, and no surprise.
