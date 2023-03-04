@@ -4,8 +4,9 @@ Welcome to the ubios-cert wiki!
 
 * [Certificate Locations on UDM](https://github.com/alxwolf/ubios-cert/wiki/Certificate-locations-on-UDM(P))
 * [$DATADIR: where various versions store their data](https://github.com/alxwolf/ubios-cert/wiki/Certificate-locations-on-UDM(P))
-* [How to display contents fromJava Keystore](https://github.com/alxwolf/ubios-cert/wiki/Handling-the-Java-Keystore)
+* [How to display contents from Java Keystore](https://github.com/alxwolf/ubios-cert/wiki/Handling-the-Java-Keystore)
 * [Upgrade process from 1.x to 2.x](https://github.com/alxwolf/ubios-cert/wiki/Upgrade-Process-from-V1.x-to-V2.x)
+* [Certificate issues on Guest Portal](https://github.com/alxwolf/ubios-cert/wiki/Guest-Portal:-Issues-with-intermediate-certificate)
 
 ## acme.sh hints
 
