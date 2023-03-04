@@ -14,5 +14,6 @@
 
 * [Provider Cloudflare: Getting Token and Account ID](https://github.com/alxwolf/ubios-cert/wiki/Cloudflare---getting-Token-and-Account-ID)
 * [Provider all-inkl.com: hashed passwords (obsolete)](https://github.com/alxwolf/ubios-cert/wiki/all-inkl.com---how-to-get-the-hashed-password)
+* [Provider OVH: Parameters](https://github.com/alxwolf/ubios-cert/wiki/Provider-OVH---Parameters)
 * [Making WireGuard start persistent after boot](https://github.com/alxwolf/ubios-cert/wiki/Make-WireGuard-persistent-on-V2.0)
 * [Fix RTSPS Feeds not working](https://github.com/alxwolf/ubios-cert/wiki/UniFi-Protect:-how-to-fix-RTSPS-Feeds-from-UniFi-Protect)
