@@ -2,7 +2,7 @@
 
 This document describes my experience while moving from V1.x (with podman containers) to V2.x (running on bare metal).
 
-I move on January 30, 2023 from EA 1.12.37 to EA 1.12.38, then to EA 2.4.27.
+I moved on January 30, 2023 from EA 1.12.37 to EA 1.12.38, then to EA 2.4.27.
 
 ## Observations and Findlings
 
@@ -75,7 +75,7 @@ ssh has been moved away from `dropbear 2018.76`. Not to a most recent version, b
 
 How to install and access with keys?
 
-Create directory `.ssh` with rights `0755` in home of `root`, drop the public key in `authorised_keys` file.
+Create directory `.ssh` with rights `0755` in home of `root`, drop the public key in `authorized_keys` file.
 
 And... :drum: drumroll ... it survives reboots. Not sure about firmware upgrades, yet.
 
