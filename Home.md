@@ -16,6 +16,7 @@ For selected providers, some nice people have contributed from their experience 
 * [How to choose the default CA in `acme.sh`](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
 * [How to address certificate issues on Guest Portal](https://github.com/alxwolf/ubios-cert/wiki/Guest-Portal:-Issues-with-intermediate-certificate)
 * [Deploy hook with `ssh` for UDM](https://github.com/alxwolf/ubios-cert/wiki/Deploy-with-acme.sh-running-on-remote-machine)
+* [Run ´acme.sh´ directly to handle other certificates](https://github.com/alxwolf/ubios-cert/wiki/Direct-access-to-´acme.sh´)
 
 ## UniFi Specialties
 
