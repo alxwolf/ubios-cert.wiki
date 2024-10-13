@@ -33,7 +33,7 @@ At certain "moments" (not clear to me, when), some hidden service will update th
 ````sh
 ssl_certificate     /data/ubios-cert/certificates/unifi-core.crt;
 ssl_certificate_key /data/ubios-cert/certificates/unifi-core.key;
-```
+````
 
 ## Captive Portal (Guest Hotspot and WiFi-Manager)
 
