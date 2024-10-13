@@ -1,8 +1,6 @@
 UDM saves its Captive Portal and WiFiman certificate in a Java Keystore. To check that cert, run command
 
-keytool -list -v -keystore /usr/lib/unifi/data/keystore`
-
-Keystore password is `aircontrolenterprise`.
+``keytool -list -v -storepass aircontrolenterprise -keystore /usr/lib/unifi/data/keystore``
 
 This should result in something like
 
