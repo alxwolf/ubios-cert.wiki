@@ -2,14 +2,37 @@
 
 Seems like UI has the intention to provide the user the largest potential to adjust systems to their needs. I trust they are working on a thorough documentation when done with their solar panels or whatever comes next, on a best effort. In other words, one could also get the impression they want to make it as complicated as possible.
 
+With the breaking changes in V3.2.7, it became even more convoluted.
 
-## Console ("HTTPS Web Interface")
+## Console ("HTTPS Web Interface" aka UniFi OS)
 
 Where to find and put the cert and key files - files are here:
 
 ```
 # to secure the core web services
-UBIOS_CERT_PATH='/mnt/data/unifi-os/unifi-core/config'
+UBIOS_CERT_PATH='/data/unifi-os/unifi-core/config'
+```
+On the other hand, they're not... seem they get overwritten from time to time with self-signed certificates ("unifi.local").
+
+A YAML file will store the paths to cert and key for the web server.
+
+````sh
+unifi_core_config_path="/data/unifi-core/config/overrides/local.yaml"
+````
+For example, like so:
+
+````sh
+# File created by ubios-cert (certificates for Unifi Dream Machines).
+ssl:
+  crt: '/data/ubios-cert/certificates/unifi-core.crt'
+  key: '/data/ubios-cert/certificates/unifi-core.key'
+````
+
+At certain "moments" (not clear to me, when), some hidden service will update the file `/data/unifi-core/config/http/local-certs.conf``, which will then look like this:
+
+````sh
+ssl_certificate     /data/ubios-cert/certificates/unifi-core.crt;
+ssl_certificate_key /data/ubios-cert/certificates/unifi-core.key;
 ```
 
 ## Captive Portal (Guest Hotspot and WiFi-Manager)
