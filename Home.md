@@ -11,6 +11,7 @@ For selected providers, some nice people have contributed from their experience 
 
 ## More tips and tricks
 
+* [Marking RADIUS certificates work](https://github.com/alxwolf/ubios-cert/wiki/RADIUS-certificates)
 * [Making WireGuard start persistent after boot](https://github.com/alxwolf/ubios-cert/wiki/Make-WireGuard-persistent-on-V2.0)
 * [Fix RTSPS Feeds not working](https://github.com/alxwolf/ubios-cert/wiki/UniFi-Protect:-how-to-fix-RTSPS-Feeds-from-UniFi-Protect)
 * [How to choose the default CA in `acme.sh`](https://github.com/alxwolf/ubios-cert/wiki/acme.sh---choosing-the-default-CA)
