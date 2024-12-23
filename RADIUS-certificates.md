@@ -5,13 +5,25 @@ I actually got it to work in RADIUS, with a nasty little hack in the newest 4.1.
 Freeradius loads the certs in `/etc/freeradius/3.0/mods-enabled/` using the symlink for 'eap'. The target of that symlink is what the unifi config overwrites with it's own path to the cert files. So, I nuked the symlink and dropped my own eap file (stored at `/data/scripts/freeradius/eap` for convenience/reinstall) in it's place. I copied the original target, then modified a few sections:
 
 ```
-tls-config tls-common { private_key_file = /data/ubios-cert/acme.sh/domain-name/domain-name.us.key certificate_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.cer ca_file = /data/ubios-cert/acme.sh/domain-name.us/ca.cer dh_file = ${certdir}/dh ca_path = ${cadir} fragment_size = 1344 auto_chain = yes
+tls-config tls-common { \
+  private_key_file = /data/ubios-cert/acme.sh/domain-name/domain-name.us.key \
+  certificate_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.cer \
+  ca_file = /data/ubios-cert/acme.sh/domain-name.us/ca.cer \
+  dh_file = ${certdir}/dh \
+  ca_path = ${cadir} \
+  fragment_size = 1344 \
+  auto_chain = yes
 ```
 
 and
 
 ```
-tls-config tls-alt { private_key_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.key certificate_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.cer ca_file = /data/ubios-cert/acme.sh/domain-name.us/ca.cer dh_file = ${certdir}/dh ca_path = ${cadir}
+tls-config tls-alt { \
+  private_key_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.key \
+  certificate_file = /data/ubios-cert/acme.sh/domain-name.us/domain-name.us.cer \
+  ca_file = /data/ubios-cert/acme.sh/domain-name.us/ca.cer \
+  dh_file = ${certdir}/dh \
+  ca_path = ${cadir}
 ```
 
 Then, dropped a script into the on-boot.d directory to check on restart:
